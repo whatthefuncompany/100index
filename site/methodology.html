@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology — 100index</title>
+<meta name="description" content="A daily, data-driven ranking of the 100 most powerful companies in the world, built from official business registers, financial filings, market data and global news.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23101216'/><text x='16' y='22' font-family='Georgia' font-size='15' font-weight='700' text-anchor='middle' fill='%23e3c27a'>100</text></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="100index home"><span class="mark">100</span><span class="word">index</span></a>
+    <nav aria-label="Main">
+      
+      <a href="index.html">Ranking</a><a href="regions.html">Regions</a><a href="sectors.html">Sectors</a><a href="movers.html">Movers</a><a href="signals.html">Signals</a><a href="methodology.html" aria-current="page">Methodology</a><a href="data.html">Data</a>
+    </nav>
+    <div class="stamp"><span class="dot seed"></span>08 Dec 2026</div>
+  </div>
+</header>
+
+<div class="banner"><div class="wrap">Preview build — figures are seed estimates. The daily pipeline replaces them with registry, filing, market and news data on its first live run.</div></div>
+
+<main id="main">
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Methodology</p>
+  <h1>How we measure corporate power.</h1>
+  <p class="lede">Power is not just size. A company is powerful when markets value it, customers pay it, it turns that into profit, it controls a large balance sheet, its trajectory is rising and the world is talking about it in a good way. The Power Score captures all six.</p>
+</div></section>
+<section class="wrap prose">
+  <h2>The Power Score</h2>
+  <p>Every company in the candidate universe (135 groups) gets a percentile rank (0–100) on each pillar. The Power Score is the weighted sum. The 100 highest scores form the index; the rest stay on the watchlist and are re-scored daily, so they can enter at any time.</p>
+  <div class="pillgrid">
+  <div class="panel"><b class="w">30%</b><h3>Market value</h3><p>Equity market capitalisation in USD (log-scaled).</p></div><div class="panel"><b class="w">20%</b><h3>Revenue</h3><p>Latest fiscal-year revenue from official filings.</p></div><div class="panel"><b class="w">20%</b><h3>Profitability</h3><p>Latest fiscal-year net income attributable to shareholders.</p></div><div class="panel"><b class="w">10%</b><h3>Balance-sheet scale</h3><p>Total assets: the economic weight a group controls.</p></div><div class="panel"><b class="w">10%</b><h3>Momentum</h3><p>Blend of 1-year (60%) and 3-month (40%) share-price performance.</p></div><div class="panel"><b class="w">10%</b><h3>News sentiment</h3><p>Global media tone over 7 days (GDELT), with headline signals.</p></div>
+  </div>
+  <p>Percentiles make the score robust: a trillion-dollar outlier cannot crush everyone else, and metrics with different units (dollars, percentages, media tone) can be combined fairly. Size metrics are log-scaled before ranking.</p>
+
+  <h2>Sources</h2>
+  <table class="src">
+    <thead><tr><th>Layer</th><th>Source</th><th>What we take</th><th>Refresh</th></tr></thead>
+    <tbody>
+      <tr><td>Business registers</td><td>Global LEI System (GLEIF), which federates the official registers: US state registries & SEC, EU national registers (Handelsregister, RCS, KvK, Companies House…), China SAMR, Japan NTA, Brazil Receita Federal, Mexico RPC and others</td><td>Legal name, LEI, register and register number, jurisdiction, legal form, headquarters, entity status</td><td>Daily</td></tr>
+      <tr><td>Financial filings — US & foreign filers</td><td>SEC EDGAR XBRL (10-K, 20-F, 40-F)</td><td>Revenue, net income, total assets, shares outstanding</td><td>Daily check, new filings picked up same day</td></tr>
+      <tr><td>Financial filings — EU/EEA & UK</td><td>ESEF annual reports via filings.xbrl.org (ESMA format)</td><td>IFRS revenue, profit, total assets</td><td>Daily check</td></tr>
+      <tr><td>Market data</td><td>Exchange quotes (NYSE, Nasdaq, Euronext, Xetra, LSE, SIX, TSE, SSE, SZSE, HKEX, B3, BMV, KRX, NSE, TWSE, Tadawul…)</td><td>Last price, 1-year daily history, currency</td><td>Every trading day</td></tr>
+      <tr><td>FX</td><td>Daily reference rates</td><td>Conversion of all values to USD</td><td>Daily</td></tr>
+      <tr><td>News</td><td>Google News + GDELT Project (global media in 100+ languages)</td><td>Headlines, 7-day article volume, average media tone, event tags</td><td>Daily</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The daily cycle</h2>
+  <ol class="steps">
+    <li><b>05:00 UTC — Collect.</b> For every candidate the pipeline queries the register, filings, market and news sources.</li>
+    <li><b>Validate & fall back.</b> Every value is stored with its source and date. If a source fails, the last verified value is kept and flagged — the index never silently drops a company.</li>
+    <li><b>Normalise.</b> Currencies are converted to USD at that day’s rate; share prices quoted in minor units (pence) are corrected.</li>
+    <li><b>Score & rank.</b> Six percentiles, one score, one ranking. The day’s snapshot is archived so rank changes and history are auditable.</li>
+    <li><b>Publish.</b> The site and the open JSON feed are regenerated and deployed.</li>
+  </ol>
+
+  <h2>Market value</h2>
+  <p>For US-listed companies market value is price × shares outstanding as reported to the SEC. For other listings, the share count is calibrated once and market value then follows the exchange price every day; the calibration is refreshed whenever a filing reports a new share count.</p>
+
+  <h2>Limitations</h2>
+  <p>Fiscal years differ between companies, and annual figures update only when new annual reports are filed. Media tone is a statistical measure, not a judgement. Some registers (notably China’s SAMR and Japan’s EDINET) restrict automated access; for those we rely on the LEI system and on filings companies make with other regulators. The 100index is an analytical product, not investment advice.</p>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <a class="brand small" href="index.html"><span class="mark">100</span><span class="word">index</span></a>
+      <p>An independent, rules-based ranking of corporate power. Recomputed every day from public registers, official filings, exchange prices and global media.</p>
+    </div>
+    <div>
+      <h4>Coverage</h4>
+      <p>United States · European Union & UK · China · Japan · Latin America · Asia-Pacific</p>
+    </div>
+    <div>
+      <h4>Last update</h4>
+      <p>2026-12-08T14:12:20Z<br>135 candidates screened</p>
+    </div>
+  </div>
+  <div class="wrap fine">© 2026 100index. Not investment advice. Data © respective sources: GLEIF (CC0), SEC EDGAR, filings.xbrl.org, exchange data, GDELT Project.</div>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

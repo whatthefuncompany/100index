@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}100index — The world's 100 most powerful companies{% endblock %}</title>
+<meta name="description" content="{% block desc %}A daily, data-driven ranking of the 100 most powerful companies in the world, built from official business registers, financial filings, market data and global news.{% endblock %}">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23101216'/><text x='16' y='22' font-family='Georgia' font-size='15' font-weight='700' text-anchor='middle' fill='%23e3c27a'>100</text></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="{{ root }}index.html" aria-label="100index home"><span class="mark">100</span><span class="word">index</span></a>
+    <nav aria-label="Main">
+      {% set nav = [('index.html','Ranking'),('regions.html','Regions'),('sectors.html','Sectors'),('movers.html','Movers'),('signals.html','Signals'),('methodology.html','Methodology'),('data.html','Data')] %}
+      {% for href, label in nav %}<a href="{{ root }}{{ href }}"{% if page == href %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+    </nav>
+    <div class="stamp"><span class="dot {{ 'live' if live else 'seed' }}"></span>{{ date|nice_date }}</div>
+  </div>
+</header>
+{% if not live %}
+<div class="banner"><div class="wrap">Preview build — figures are seed estimates. The daily pipeline replaces them with registry, filing, market and news data on its first live run.</div></div>
+{% endif %}
+<main id="main">{% block body %}{% endblock %}</main>
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <a class="brand small" href="{{ root }}index.html"><span class="mark">100</span><span class="word">index</span></a>
+      <p>An independent, rules-based ranking of corporate power. Recomputed every day from public registers, official filings, exchange prices and global media.</p>
+    </div>
+    <div>
+      <h4>Coverage</h4>
+      <p>United States · European Union & UK · China · Japan · Latin America · Asia-Pacific</p>
+    </div>
+    <div>
+      <h4>Last update</h4>
+      <p>{{ meta.generated }}<br>{{ meta.health.candidates }} candidates screened</p>
+    </div>
+  </div>
+  <div class="wrap fine">© {{ year }} 100index. Not investment advice. Data © respective sources: GLEIF (CC0), SEC EDGAR, filings.xbrl.org, exchange data, GDELT Project.</div>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="{{ root }}assets/app.js" defer></script>
+</body>
+</html>

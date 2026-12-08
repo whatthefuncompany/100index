@@ -1,0 +1,51 @@
+name: Daily index update
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC (after Asian close, before EU open)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Collect, score, rank
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}   # e.g. "100index research data@yourdomain.com" (required by SEC)
+        run: python -m pipeline.run
+      - name: Build site
+        run: python -m pipeline.build
+      - name: Commit data snapshot
+        run: |
+          git config user.name "100index-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git commit -m "Daily snapshot $(date -u +%F)" || echo "no changes"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

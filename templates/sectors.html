@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import scorebar, chip %}
+{% block title %}Sectors — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Sectors</p>
+  <h1>Which industries hold the power.</h1>
+  <p class="lede">Combined market value of index members by sector.</p>
+  <div class="panel">{{ sector_chart }}</div>
+</div></section>
+<section class="wrap sectors">
+{% for s in sectors %}
+  <article class="panel" id="{{ s.slug }}">
+    <div class="phead"><h3>{{ s.name }}</h3><span class="muted">{{ s.count }} companies · avg score {{ '%.1f'|format(s.avg_score) }}</span></div>
+    <ol class="rlist">{% for c in s.members %}<li><span class="rk">#{{ c.rank }}</span><a href="company/{{ c.slug }}.html">{{ c.hq|flag }} {{ c.name }}</a><span class="muted">{{ c.mcap|money }}</span></li>{% endfor %}</ol>
+  </article>
+{% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,5537 @@
+{
+ "alphabet": {
+  "fields": {
+   "mcap": {
+    "v": 3500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 385.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 124.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 190.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "apple": {
+  "fields": {
+   "mcap": {
+    "v": 3900.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 416.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 112.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 360.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 166.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "jpmorgan": {
+  "fields": {
+   "mcap": {
+    "v": 850.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 280.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 58.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 4500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 318.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "microsoft": {
+  "fields": {
+   "mcap": {
+    "v": 3700.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 282.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 102.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 620.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 228.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "amazon": {
+  "fields": {
+   "mcap": {
+    "v": 2400.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 690.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 680.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 1560.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "nvidia": {
+  "fields": {
+   "mcap": {
+    "v": 4400.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 165.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 86.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 36.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "samsung": {
+  "fields": {
+   "mcap": {
+    "v": 520.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 220.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 24.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 350.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "berkshire": {
+  "fields": {
+   "mcap": {
+    "v": 1080.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 372.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1150.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 392.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "tsmc": {
+  "fields": {
+   "mcap": {
+    "v": 1500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 115.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 200.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 83.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "saudi-aramco": {
+  "fields": {
+   "mcap": {
+    "v": 1600.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 440.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 650.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 74.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "meta": {
+  "fields": {
+   "mcap": {
+    "v": 1650.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 190.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 78.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "walmart": {
+  "fields": {
+   "mcap": {
+    "v": 830.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 700.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 270.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 2100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "icbc": {
+  "fields": {
+   "mcap": {
+    "v": 380.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 51.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 6900.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 415.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "tencent": {
+  "fields": {
+   "mcap": {
+    "v": 720.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 92.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 26.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 265.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "abc": {
+  "fields": {
+   "mcap": {
+    "v": 320.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 39.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 6100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 445.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "exxon": {
+  "fields": {
+   "mcap": {
+    "v": 490.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 335.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 450.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 61.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -1.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "alibaba": {
+  "fields": {
+   "mcap": {
+    "v": 380.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 138.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "bank-of-america": {
+  "fields": {
+   "mcap": {
+    "v": 390.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 28.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 3300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 213.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "broadcom": {
+  "fields": {
+   "mcap": {
+    "v": 1700.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 23.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 37.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ccb": {
+  "fields": {
+   "mcap": {
+    "v": 290.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 46.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 5800.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 376.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "johnson-johnson": {
+  "fields": {
+   "mcap": {
+    "v": 470.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 92.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 22.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 195.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 139.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "toyota": {
+  "fields": {
+   "mcap": {
+    "v": 280.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 315.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 32.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 640.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 384.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "bank-of-china": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 33.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 4900.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 307.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "hsbc": {
+  "fields": {
+   "mcap": {
+    "v": 240.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 66.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 23.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 3200.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 211.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "wells-fargo": {
+  "fields": {
+   "mcap": {
+    "v": 280.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 83.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1930.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 212.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "petrochina": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 410.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 23.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 380.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 370.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "eli-lilly": {
+  "fields": {
+   "mcap": {
+    "v": 900.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 59.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "unitedhealth": {
+  "fields": {
+   "mcap": {
+    "v": 300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 440.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 310.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 400.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "chevron": {
+  "fields": {
+   "mcap": {
+    "v": 310.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 190.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 325.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "china-mobile": {
+  "fields": {
+   "mcap": {
+    "v": 240.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 19.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 290.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 450.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "morgan-stanley": {
+  "fields": {
+   "mcap": {
+    "v": 260.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 66.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "oracle": {
+  "fields": {
+   "mcap": {
+    "v": 620.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 59.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 162.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "goldman-sachs": {
+  "fields": {
+   "mcap": {
+    "v": 260.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 57.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1800.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 46.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "shell": {
+  "fields": {
+   "mcap": {
+    "v": 215.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 285.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 390.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 96.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "home-depot": {
+  "fields": {
+   "mcap": {
+    "v": 380.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 165.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 96.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 470.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "sk-hynix": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 21.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 32.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 150.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "lvmh": {
+  "fields": {
+   "mcap": {
+    "v": 340.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 92.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 160.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 215.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "tesla": {
+  "fields": {
+   "mcap": {
+    "v": 1450.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "citigroup": {
+  "fields": {
+   "mcap": {
+    "v": 185.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 13.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 2550.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 229.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "procter-gamble": {
+  "fields": {
+   "mcap": {
+    "v": 350.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 84.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 108.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "costco": {
+  "fields": {
+   "mcap": {
+    "v": 410.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 275.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 77.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 333.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ping-an": {
+  "fields": {
+   "mcap": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1700.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 273.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "visa": {
+  "fields": {
+   "mcap": {
+    "v": 660.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 31.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "allianz": {
+  "fields": {
+   "mcap": {
+    "v": 160.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 11.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 157.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "santander": {
+  "fields": {
+   "mcap": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 2000.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 207.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "caterpillar": {
+  "fields": {
+   "mcap": {
+    "v": 270.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 63.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 87.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 113.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "verizon": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 137.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 385.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "mufg": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 2700.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "nestle": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 277.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ibm": {
+  "fields": {
+   "mcap": {
+    "v": 280.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 64.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 270.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "cisco": {
+  "fields": {
+   "mcap": {
+    "v": 290.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 57.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 122.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 86.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "netflix": {
+  "fields": {
+   "mcap": {
+    "v": 470.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 11.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "att": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 123.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 11.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 395.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 141.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "roche": {
+  "fields": {
+   "mcap": {
+    "v": 270.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 104.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "deutsche-telekom": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 330.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 198.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "merck": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 64.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 17.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 117.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 75.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "siemens": {
+  "fields": {
+   "mcap": {
+    "v": 210.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 9.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 165.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 313.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "reliance": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 115.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 215.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 347.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "totalenergies": {
+  "fields": {
+   "mcap": {
+    "v": 135.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 215.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 285.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 102.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ge-aerospace": {
+  "fields": {
+   "mcap": {
+    "v": 320.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 42.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 53.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "abbvie": {
+  "fields": {
+   "mcap": {
+    "v": 400.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 59.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 135.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "rtx": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 165.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 186.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "royal-bank-canada": {
+  "fields": {
+   "mcap": {
+    "v": 205.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 98.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "coca-cola": {
+  "fields": {
+   "mcap": {
+    "v": 300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 69.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "novartis": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 52.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 76.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "disney": {
+  "fields": {
+   "mcap": {
+    "v": 200.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 94.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 196.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 233.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "mastercard": {
+  "fields": {
+   "mcap": {
+    "v": 520.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 31.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "asml": {
+  "fields": {
+   "mcap": {
+    "v": 380.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 32.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 52.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 44.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "volkswagen": {
+  "fields": {
+   "mcap": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 350.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 13.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 690.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 679.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "softbank": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 65.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "catl": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 130.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "sony": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 112.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "bnp-paribas": {
+  "fields": {
+   "mcap": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 13.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 3000.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 178.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "micron": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 37.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 48.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "airbus": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 75.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 135.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 157.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "pepsico": {
+  "fields": {
+   "mcap": {
+    "v": 200.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 92.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 9.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 319.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "pdd": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 24.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "astrazeneca": {
+  "fields": {
+   "mcap": {
+    "v": 240.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 56.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 94.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "amd": {
+  "fields": {
+   "mcap": {
+    "v": 350.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 32.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 77.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 28.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "mercedes-benz": {
+  "fields": {
+   "mcap": {
+    "v": 65.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 160.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 11.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 290.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 166.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "uber": {
+  "fields": {
+   "mcap": {
+    "v": 190.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 48.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 31.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "cnooc": {
+  "fields": {
+   "mcap": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 58.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 19.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 22.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "smfg": {
+  "fields": {
+   "mcap": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 2000.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "novo-nordisk": {
+  "fields": {
+   "mcap": {
+    "v": 220.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 78.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "hdfc-bank": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 460.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 214.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "intesa": {
+  "fields": {
+   "mcap": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1000.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 94.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "pfizer": {
+  "fields": {
+   "mcap": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 63.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 215.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 81.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "palantir": {
+  "fields": {
+   "mcap": {
+    "v": 420.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 1.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "intel": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 53.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": -19.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 196.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 102.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "mitsubishi-corp": {
+  "fields": {
+   "mcap": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 150.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ubs": {
+  "fields": {
+   "mcap": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 1600.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 105.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "moutai": {
+  "fields": {
+   "mcap": {
+    "v": 250.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 24.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 41.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 34.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "sap": {
+  "fields": {
+   "mcap": {
+    "v": 300.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 82.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "loreal": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 57.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "byd": {
+  "fields": {
+   "mcap": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 107.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 900.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "unilever": {
+  "fields": {
+   "mcap": {
+    "v": 150.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 66.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 128.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "qualcomm": {
+  "fields": {
+   "mcap": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 44.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 11.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 49.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "itau": {
+  "fields": {
+   "mcap": {
+    "v": 75.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 500.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 96.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "boeing": {
+  "fields": {
+   "mcap": {
+    "v": 160.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": -10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 155.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 172.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "iberdrola": {
+  "fields": {
+   "mcap": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 49.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 42.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "thermo-fisher": {
+  "fields": {
+   "mcap": {
+    "v": 220.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 43.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "bhp": {
+  "fields": {
+   "mcap": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 51.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 9.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 102.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ab-inbev": {
+  "fields": {
+   "mcap": {
+    "v": 120.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 59.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 210.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 144.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "hitachi": {
+  "fields": {
+   "mcap": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 65.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 268.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "xiaomi": {
+  "fields": {
+   "mcap": {
+    "v": 160.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 43.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "honda": {
+  "fields": {
+   "mcap": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 145.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 195.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 194.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "petrobras": {
+  "fields": {
+   "mcap": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 190.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 41.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "hermes": {
+  "fields": {
+   "mcap": {
+    "v": 260.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 17.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 24.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "salesforce": {
+  "fields": {
+   "mcap": {
+    "v": 230.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 76.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -28.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "inditex": {
+  "fields": {
+   "mcap": {
+    "v": 170.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 42.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 162.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "zijin": {
+  "fields": {
+   "mcap": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 42.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 58.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "safran": {
+  "fields": {
+   "mcap": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "shopify": {
+  "fields": {
+   "mcap": {
+    "v": 200.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 14.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "schneider": {
+  "fields": {
+   "mcap": {
+    "v": 150.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 42.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 70.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 155.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "banco-do-brasil": {
+  "fields": {
+   "mcap": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 400.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 85.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "spotify": {
+  "fields": {
+   "mcap": {
+    "v": 130.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 1.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "america-movil": {
+  "fields": {
+   "mcap": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 46.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 176.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "vale": {
+  "fields": {
+   "mcap": {
+    "v": 45.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 64.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "tcs": {
+  "fields": {
+   "mcap": {
+    "v": 125.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 610.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "meituan": {
+  "fields": {
+   "mcap": {
+    "v": 80.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 140.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "rheinmetall": {
+  "fields": {
+   "mcap": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 1.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 32.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 180.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "walmex": {
+  "fields": {
+   "mcap": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 240.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 5.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "tokyo-electron": {
+  "fields": {
+   "mcap": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "nintendo": {
+  "fields": {
+   "mcap": {
+    "v": 100.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 22.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "mercadolibre": {
+  "fields": {
+   "mcap": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 25.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 26.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 84.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "fast-retailing": {
+  "fields": {
+   "mcap": {
+    "v": 110.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 22.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 26.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 60.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 10.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "southern-copper": {
+  "fields": {
+   "mcap": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 18.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "nubank": {
+  "fields": {
+   "mcap": {
+    "v": 75.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 12.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 55.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 9.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "grupo-mexico": {
+  "fields": {
+   "mcap": {
+    "v": 50.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 4.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 31.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "banorte": {
+  "fields": {
+   "mcap": {
+    "v": 28.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 95.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 33.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "ambev": {
+  "fields": {
+   "mcap": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 16.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 3.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 26.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 43.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "credicorp": {
+  "fields": {
+   "mcap": {
+    "v": 20.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 6.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 1.5,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 65.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 38.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "femsa": {
+  "fields": {
+   "mcap": {
+    "v": 35.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 40.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 390.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": 0.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "keyence": {
+  "fields": {
+   "mcap": {
+    "v": 90.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 2.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 26.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 13.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ },
+ "weg": {
+  "fields": {
+   "mcap": {
+    "v": 30.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "revenue": {
+    "v": 7.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "net_income": {
+    "v": 1.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "assets": {
+    "v": 8.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "employees": {
+    "v": 47.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   },
+   "ret1y": {
+    "v": -15.0,
+    "src": "Seed estimate",
+    "asof": "seed"
+   }
+  },
+  "registry": null,
+  "filing": null,
+  "market": {},
+  "news": {
+   "items": []
+  },
+  "implied_shares": null
+ }
+}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_macros.html" import delta, scorebar %}
+{% block title %}Regions — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Regions</p>
+  <h1>Five registers, one ranking.</h1>
+  <p class="lede">How corporate power is distributed across the jurisdictions we monitor — and which register each company’s identity is verified against.</p>
+  <div class="share">{{ share_bar }}</div>
+</div></section>
+<section class="wrap regions">
+{% for r in regions %}
+  <article class="panel region" id="{{ r.slug }}">
+    <div class="rtitle"><i style="background:var(--series-{{ r.slot }})"></i><h2>{{ r.name }}</h2></div>
+    <p class="muted small">{{ r.note }}</p>
+    <dl class="facts three"><div><dt>In index</dt><dd>{{ r.count }}</dd></div><div><dt>Market value</dt><dd>{{ r.mcap|money }}</dd></div><div><dt>Net income</dt><dd>{{ r.profit|money }}</dd></div></dl>
+    <ol class="rlist">{% for c in r.members %}<li><span class="rk">#{{ c.rank }}</span><a href="company/{{ c.slug }}.html">{{ c.hq|flag }} {{ c.name }}</a>{{ scorebar(c.score) }}</li>{% endfor %}</ol>
+    {% if r.watch %}<p class="watch"><b>Watchlist:</b> {% for c in r.watch %}<a href="company/{{ c.slug }}.html">{{ c.name }}</a> <span class="muted">#{{ c.rank }}</span>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+  </article>
+{% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_macros.html" import tags %}
+{% block title %}Signals — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Signals</p>
+  <h1>The news that can change direction.</h1>
+  <p class="lede">Headlines from the last 72 hours, tagged by the kind of event that tends to move a company: deals, earnings, regulation, litigation, leadership, workforce, products and capital.</p>
+  <div class="chips static">{% for k, n in signal_counts.most_common() %}<span class="tag t-{{ k|lower|replace('&','')|replace(' ','') }}">{{ k }} · {{ n }}</span>{% endfor %}</div>
+</div></section>
+<section class="wrap">
+  <div class="panel">
+  {% if signals %}<ul class="feed wide">{% for s in signals %}
+    <li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>
+    <div class="meta"><a class="co" href="company/{{ s.company.slug }}.html">#{{ s.company.rank }} {{ s.company.name }}</a> · {{ s.source }} · {{ s.published|nice_date if s.published else '' }} {{ tags(s.signals) }}</div></li>
+  {% endfor %}</ul>
+  {% else %}<p class="empty">No signals yet — the news monitor fills this page on its first live run.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

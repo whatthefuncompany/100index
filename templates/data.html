@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Open data — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Open data</p>
+  <h1>Every number, downloadable.</h1>
+  <p class="lede">The current ranking is published as a JSON feed, regenerated with each daily run.</p>
+  <p><a class="btn" href="api/index.json">api/index.json</a></p>
+</div></section>
+<section class="wrap grid-2">
+  <div class="panel"><div class="phead"><h3>Pipeline health</h3></div>
+    <dl class="facts"><div><dt>Run mode</dt><dd>{{ meta.mode|upper }}</dd></div><div><dt>Generated</dt><dd>{{ meta.generated }}</dd></div>
+    <div><dt>Candidates</dt><dd>{{ meta.health.candidates }}</dd></div><div><dt>Fully refreshed</dt><dd>{{ meta.health.clean }}</dd></div></dl>
+    {% if meta.health.errors %}<details><summary>{{ meta.health.errors|length }} companies with a source issue (last good value kept)</summary><ul class="errs">{% for s, e in meta.health.errors.items() %}<li><b>{{ s }}</b>: {{ e|join('; ') }}</li>{% endfor %}</ul></details>{% endif %}
+  </div>
+  <div class="panel"><div class="phead"><h3>Daily snapshots</h3></div>
+    <ul class="mini">{% for h in history|reverse %}<li><span>{{ h.date|nice_date }}</span><span class="muted">{{ h.mode }}</span><b>{{ h.ranks|length }} scored</b></li>{% endfor %}</ul>
+  </div>
+</section>
+{% endblock %}

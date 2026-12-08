@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Methodology — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Methodology</p>
+  <h1>How we measure corporate power.</h1>
+  <p class="lede">Power is not just size. A company is powerful when markets value it, customers pay it, it turns that into profit, it controls a large balance sheet, its trajectory is rising and the world is talking about it in a good way. The Power Score captures all six.</p>
+</div></section>
+<section class="wrap prose">
+  <h2>The Power Score</h2>
+  <p>Every company in the candidate universe ({{ meta.health.candidates }} groups) gets a percentile rank (0–100) on each pillar. The Power Score is the weighted sum. The 100 highest scores form the index; the rest stay on the watchlist and are re-scored daily, so they can enter at any time.</p>
+  <div class="pillgrid">
+  {% for p in pillars %}<div class="panel"><b class="w">{{ (p.weight*100)|int }}%</b><h3>{{ p.label }}</h3><p>{{ p.desc }}</p></div>{% endfor %}
+  </div>
+  <p>Percentiles make the score robust: a trillion-dollar outlier cannot crush everyone else, and metrics with different units (dollars, percentages, media tone) can be combined fairly. Size metrics are log-scaled before ranking.</p>
+
+  <h2>Sources</h2>
+  <table class="src">
+    <thead><tr><th>Layer</th><th>Source</th><th>What we take</th><th>Refresh</th></tr></thead>
+    <tbody>
+      <tr><td>Business registers</td><td>Global LEI System (GLEIF), which federates the official registers: US state registries & SEC, EU national registers (Handelsregister, RCS, KvK, Companies House…), China SAMR, Japan NTA, Brazil Receita Federal, Mexico RPC and others</td><td>Legal name, LEI, register and register number, jurisdiction, legal form, headquarters, entity status</td><td>Daily</td></tr>
+      <tr><td>Financial filings — US & foreign filers</td><td>SEC EDGAR XBRL (10-K, 20-F, 40-F)</td><td>Revenue, net income, total assets, shares outstanding</td><td>Daily check, new filings picked up same day</td></tr>
+      <tr><td>Financial filings — EU/EEA & UK</td><td>ESEF annual reports via filings.xbrl.org (ESMA format)</td><td>IFRS revenue, profit, total assets</td><td>Daily check</td></tr>
+      <tr><td>Market data</td><td>Exchange quotes (NYSE, Nasdaq, Euronext, Xetra, LSE, SIX, TSE, SSE, SZSE, HKEX, B3, BMV, KRX, NSE, TWSE, Tadawul…)</td><td>Last price, 1-year daily history, currency</td><td>Every trading day</td></tr>
+      <tr><td>FX</td><td>Daily reference rates</td><td>Conversion of all values to USD</td><td>Daily</td></tr>
+      <tr><td>News</td><td>Google News + GDELT Project (global media in 100+ languages)</td><td>Headlines, 7-day article volume, average media tone, event tags</td><td>Daily</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The daily cycle</h2>
+  <ol class="steps">
+    <li><b>05:00 UTC — Collect.</b> For every candidate the pipeline queries the register, filings, market and news sources.</li>
+    <li><b>Validate & fall back.</b> Every value is stored with its source and date. If a source fails, the last verified value is kept and flagged — the index never silently drops a company.</li>
+    <li><b>Normalise.</b> Currencies are converted to USD at that day’s rate; share prices quoted in minor units (pence) are corrected.</li>
+    <li><b>Score & rank.</b> Six percentiles, one score, one ranking. The day’s snapshot is archived so rank changes and history are auditable.</li>
+    <li><b>Publish.</b> The site and the open JSON feed are regenerated and deployed.</li>
+  </ol>
+
+  <h2>Market value</h2>
+  <p>For US-listed companies market value is price × shares outstanding as reported to the SEC. For other listings, the share count is calibrated once and market value then follows the exchange price every day; the calibration is refreshed whenever a filing reports a new share count.</p>
+
+  <h2>Limitations</h2>
+  <p>Fiscal years differ between companies, and annual figures update only when new annual reports are filed. Media tone is a statistical measure, not a judgement. Some registers (notably China’s SAMR and Japan’s EDINET) restrict automated access; for those we rely on the LEI system and on filings companies make with other regulators. The 100index is an analytical product, not investment advice.</p>
+</section>
+{% endblock %}

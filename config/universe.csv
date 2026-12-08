@@ -1,0 +1,136 @@
+slug,name,legal_name,ticker,sec_ticker,hq,region,sector,mcap,revenue,net_income,assets,employees,ret1y
+nvidia,NVIDIA,NVIDIA CORPORATION,NVDA,NVDA,US,North America,Semiconductors,4400,165,86,140,36,38
+microsoft,Microsoft,MICROSOFT CORPORATION,MSFT,MSFT,US,North America,Software & Cloud,3700,282,102,620,228,15
+apple,Apple,Apple Inc.,AAPL,AAPL,US,North America,Consumer Tech,3900,416,112,360,166,14
+alphabet,Alphabet,Alphabet Inc.,GOOGL,GOOGL,US,North America,Internet & Media,3500,385,124,500,190,55
+amazon,Amazon,"Amazon.com, Inc.",AMZN,AMZN,US,North America,E-commerce & Cloud,2400,690,70,680,1560,8
+meta,Meta Platforms,"Meta Platforms, Inc.",META,META,US,North America,Internet & Media,1650,190,70,300,78,10
+broadcom,Broadcom,Broadcom Inc.,AVGO,AVGO,US,North America,Semiconductors,1700,60,23,170,37,55
+tesla,Tesla,"Tesla, Inc.",TSLA,TSLA,US,North America,Automotive,1450,95,6,125,125,12
+berkshire,Berkshire Hathaway,Berkshire Hathaway Inc.,BRK-B,BRK-B,US,North America,Financials,1080,372,90,1150,392,5
+jpmorgan,JPMorgan Chase,JPMORGAN CHASE & CO.,JPM,JPM,US,North America,Banking,850,280,58,4500,318,30
+eli-lilly,Eli Lilly,ELI LILLY AND COMPANY,LLY,LLY,US,North America,Pharma & Health,900,59,18,90,47,25
+visa,Visa,Visa Inc.,V,V,US,North America,Payments,660,40,20,100,31,8
+oracle,Oracle,ORACLE CORPORATION,ORCL,ORCL,US,North America,Software & Cloud,620,59,12,170,162,25
+walmart,Walmart,Walmart Inc.,WMT,WMT,US,North America,Retail,830,700,20,270,2100,15
+exxon,ExxonMobil,EXXON MOBIL CORPORATION,XOM,XOM,US,North America,Energy,490,335,30,450,61,-1
+mastercard,Mastercard,Mastercard Incorporated,MA,MA,US,North America,Payments,520,31,14,50,35,6
+unitedhealth,UnitedHealth Group,UNITEDHEALTH GROUP INCORPORATED,UNH,UNH,US,North America,Pharma & Health,300,440,14,310,400,-40
+johnson-johnson,Johnson & Johnson,JOHNSON & JOHNSON,JNJ,JNJ,US,North America,Pharma & Health,470,92,22,195,139,30
+costco,Costco,COSTCO WHOLESALE CORPORATION,COST,COST,US,North America,Retail,410,275,8,77,333,-2
+netflix,Netflix,"NETFLIX, INC.",NFLX,NFLX,US,North America,Internet & Media,470,45,11,55,14,30
+home-depot,Home Depot,"The Home Depot, Inc.",HD,HD,US,North America,Retail,380,165,15,96,470,-8
+procter-gamble,Procter & Gamble,The Procter & Gamble Company,PG,PG,US,North America,Consumer Staples,350,84,16,125,108,-12
+bank-of-america,Bank of America,BANK OF AMERICA CORPORATION,BAC,BAC,US,North America,Banking,390,105,28,3300,213,15
+abbvie,AbbVie,AbbVie Inc.,ABBV,ABBV,US,North America,Pharma & Health,400,59,4,135,55,25
+chevron,Chevron,CHEVRON CORPORATION,CVX,CVX,US,North America,Energy,310,190,14,325,45,0
+coca-cola,Coca-Cola,THE COCA-COLA COMPANY,KO,KO,US,North America,Consumer Staples,300,47,12,105,69,10
+amd,AMD,"ADVANCED MICRO DEVICES, INC.",AMD,AMD,US,North America,Semiconductors,350,32,3,77,28,70
+palantir,Palantir,Palantir Technologies Inc.,PLTR,PLTR,US,North America,Software & Cloud,420,4,1,8,4,140
+cisco,Cisco,"CISCO SYSTEMS, INC.",CSCO,CSCO,US,North America,Networking,290,57,10,122,86,25
+salesforce,Salesforce,"Salesforce, Inc.",CRM,CRM,US,North America,Software & Cloud,230,40,6,100,76,-28
+wells-fargo,Wells Fargo,WELLS FARGO & COMPANY,WFC,WFC,US,North America,Banking,280,83,20,1930,212,20
+goldman-sachs,Goldman Sachs,"The Goldman Sachs Group, Inc.",GS,GS,US,North America,Banking,260,57,15,1800,46,40
+morgan-stanley,Morgan Stanley,MORGAN STANLEY,MS,MS,US,North America,Banking,260,66,15,1300,80,25
+ibm,IBM,INTERNATIONAL BUSINESS MACHINES CORPORATION,IBM,IBM,US,North America,Software & Cloud,280,64,7,145,270,35
+ge-aerospace,GE Aerospace,GENERAL ELECTRIC COMPANY,GE,GE,US,North America,Aerospace & Defense,320,42,7,125,53,70
+caterpillar,Caterpillar,CATERPILLAR INC.,CAT,CAT,US,North America,Industrials,270,63,10,87,113,45
+merck,Merck & Co.,"Merck & Co., Inc.",MRK,MRK,US,North America,Pharma & Health,250,64,17,117,75,-5
+pepsico,PepsiCo,"PepsiCo, Inc.",PEP,PEP,US,North America,Consumer Staples,200,92,9,100,319,-5
+thermo-fisher,Thermo Fisher,THERMO FISHER SCIENTIFIC INC.,TMO,TMO,US,North America,Pharma & Health,220,43,6,100,125,5
+intel,Intel,INTEL CORPORATION,INTC,INTC,US,North America,Semiconductors,170,53,-19,196,102,80
+qualcomm,Qualcomm,QUALCOMM INCORPORATED,QCOM,QCOM,US,North America,Semiconductors,180,44,11,55,49,5
+micron,Micron,"MICRON TECHNOLOGY, INC.",MU,MU,US,North America,Semiconductors,250,37,8,80,48,140
+disney,Walt Disney,The Walt Disney Company,DIS,DIS,US,North America,Internet & Media,200,94,12,196,233,-2
+verizon,Verizon,VERIZON COMMUNICATIONS INC.,VZ,VZ,US,North America,Telecom,170,137,18,385,100,0
+att,AT&T,AT&T INC.,T,T,US,North America,Telecom,180,123,11,395,141,10
+rtx,RTX,RTX CORPORATION,RTX,RTX,US,North America,Aerospace & Defense,230,85,6,165,186,45
+boeing,Boeing,THE BOEING COMPANY,BA,BA,US,North America,Aerospace & Defense,160,80,-10,155,172,20
+pfizer,Pfizer,PFIZER INC.,PFE,PFE,US,North America,Pharma & Health,145,63,8,215,81,-5
+citigroup,Citigroup,CITIGROUP INC.,C,C,US,North America,Banking,185,85,13,2550,229,40
+uber,Uber,"Uber Technologies, Inc.",UBER,UBER,US,North America,Internet & Media,190,48,10,55,31,35
+royal-bank-canada,Royal Bank of Canada,ROYAL BANK OF CANADA,RY.TO,RY,CA,North America,Banking,205,45,14,1500,98,20
+shopify,Shopify,SHOPIFY INC.,SHOP.TO,SHOP,CA,North America,E-commerce & Cloud,200,10,2,14,8,45
+tsmc,TSMC,TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LIMITED,2330.TW,TSM,TW,Asia-Pacific,Semiconductors,1500,115,45,200,83,50
+samsung,Samsung Electronics,"SAMSUNG ELECTRONICS CO., LTD.",005930.KS,,KR,Asia-Pacific,Consumer Tech,520,220,24,350,125,80
+sk-hynix,SK hynix,"SK HYNIX INC.",000660.KS,,KR,Asia-Pacific,Semiconductors,250,60,21,85,32,150
+reliance,Reliance Industries,RELIANCE INDUSTRIES LIMITED,RELIANCE.NS,,IN,Asia-Pacific,Conglomerates,230,115,8,215,347,5
+hdfc-bank,HDFC Bank,HDFC BANK LIMITED,HDFCBANK.NS,HDB,IN,Asia-Pacific,Banking,180,40,8,460,214,10
+tcs,Tata Consultancy Services,TATA CONSULTANCY SERVICES LIMITED,TCS.NS,,IN,Asia-Pacific,Software & Cloud,125,30,6,18,610,-25
+bhp,BHP Group,BHP GROUP LIMITED,BHP.AX,BHP,AU,Asia-Pacific,Materials & Mining,140,51,9,102,90,5
+saudi-aramco,Saudi Aramco,SAUDI ARABIAN OIL COMPANY,2222.SR,,SA,Asia-Pacific,Energy,1600,440,105,650,74,-12
+tencent,Tencent,TENCENT HOLDINGS LIMITED,0700.HK,,CN,Greater China,Internet & Media,720,92,26,265,110,55
+alibaba,Alibaba Group,ALIBABA GROUP HOLDING LIMITED,9988.HK,BABA,CN,Greater China,E-commerce & Cloud,380,138,18,250,125,80
+icbc,ICBC,INDUSTRIAL AND COMMERCIAL BANK OF CHINA LIMITED,601398.SS,,CN,Greater China,Banking,380,110,51,6900,415,25
+ccb,China Construction Bank,CHINA CONSTRUCTION BANK CORPORATION,601939.SS,,CN,Greater China,Banking,290,100,46,5800,376,20
+abc,Agricultural Bank of China,AGRICULTURAL BANK OF CHINA LIMITED,601288.SS,,CN,Greater China,Banking,320,95,39,6100,445,40
+bank-of-china,Bank of China,BANK OF CHINA LIMITED,601988.SS,,CN,Greater China,Banking,250,90,33,4900,307,20
+moutai,Kweichow Moutai,KWEICHOW MOUTAI CO.LTD.,600519.SS,,CN,Greater China,Consumer Staples,250,24,12,41,34,-10
+petrochina,PetroChina,PETROCHINA COMPANY LIMITED,601857.SS,PTR,CN,Greater China,Energy,230,410,23,380,370,5
+china-mobile,China Mobile,CHINA MOBILE LIMITED,0941.HK,,CN,Greater China,Telecom,240,145,19,290,450,15
+catl,CATL,CONTEMPORARY AMPEREX TECHNOLOGY CO. LIMITED,300750.SZ,,CN,Greater China,Industrials,230,50,7,110,130,60
+byd,BYD,BYD COMPANY LIMITED,1211.HK,,CN,Greater China,Automotive,140,107,6,110,900,-5
+xiaomi,Xiaomi,XIAOMI CORPORATION,1810.HK,,CN,Greater China,Consumer Tech,160,50,4,60,43,40
+ping-an,Ping An Insurance,PING AN INSURANCE (GROUP) COMPANY OF CHINA,601318.SS,,CN,Greater China,Insurance,140,140,18,1700,273,20
+pdd,PDD Holdings,PDD Holdings Inc.,PDD,PDD,CN,Greater China,E-commerce & Cloud,170,55,15,70,24,15
+meituan,Meituan,MEITUAN,3690.HK,,CN,Greater China,Internet & Media,80,47,5,55,140,-40
+cnooc,CNOOC,CNOOC LIMITED,0883.HK,,CN,Greater China,Energy,120,58,19,145,22,0
+zijin,Zijin Mining,ZIJIN MINING GROUP COMPANY LIMITED,601899.SS,,CN,Greater China,Materials & Mining,110,42,4,58,60,90
+toyota,Toyota Motor,TOYOTA MOTOR CORPORATION,7203.T,TM,JP,Japan,Automotive,280,315,32,640,384,5
+mufg,Mitsubishi UFJ Financial,"MITSUBISHI UFJ FINANCIAL GROUP, INC.",8306.T,MUFG,JP,Japan,Banking,180,60,12,2700,120,40
+sony,Sony Group,SONY GROUP CORPORATION,6758.T,SONY,JP,Japan,Consumer Tech,170,85,7,230,112,30
+hitachi,Hitachi,"HITACHI, LTD.",6501.T,,JP,Japan,Industrials,140,65,4,90,268,20
+smfg,Sumitomo Mitsui Financial,"SUMITOMO MITSUI FINANCIAL GROUP, INC.",8316.T,SMFG,JP,Japan,Banking,110,50,8,2000,120,30
+fast-retailing,Fast Retailing,"FAST RETAILING CO., LTD.",9983.T,,JP,Japan,Retail,110,22,3,26,60,10
+softbank,SoftBank Group,SOFTBANK GROUP CORP.,9984.T,,JP,Japan,Conglomerates,180,47,8,300,65,120
+mitsubishi-corp,Mitsubishi Corporation,MITSUBISHI CORPORATION,8058.T,,JP,Japan,Conglomerates,85,125,6,150,80,15
+keyence,Keyence,KEYENCE CORPORATION,6861.T,,JP,Japan,Industrials,90,7,2,26,13,-15
+tokyo-electron,Tokyo Electron,TOKYO ELECTRON LIMITED,8035.T,,JP,Japan,Semiconductors,95,16,4,20,18,20
+nintendo,Nintendo,"NINTENDO CO., LTD.",7974.T,,JP,Japan,Consumer Tech,100,8,2,22,8,40
+honda,Honda Motor,"HONDA MOTOR CO., LTD.",7267.T,HMC,JP,Japan,Automotive,50,145,5,195,194,5
+asml,ASML,ASML HOLDING N.V.,ASML.AS,ASML,NL,Europe,Semiconductors,380,32,10,52,44,40
+sap,SAP,SAP SE,SAP.DE,SAP,DE,Europe,Software & Cloud,300,38,6,82,110,-10
+lvmh,LVMH,LVMH MOET HENNESSY LOUIS VUITTON,MC.PA,,FR,Europe,Luxury,340,92,14,160,215,0
+novo-nordisk,Novo Nordisk,NOVO NORDISK A/S,NOVO-B.CO,NVO,DK,Europe,Pharma & Health,220,45,15,70,78,-50
+nestle,Nestlé,NESTLÉ S.A.,NESN.SW,,CH,Europe,Consumer Staples,250,105,12,145,277,0
+roche,Roche,ROCHE HOLDING AG,ROG.SW,,CH,Europe,Pharma & Health,270,70,10,95,104,15
+novartis,Novartis,NOVARTIS AG,NOVN.SW,NVS,CH,Europe,Pharma & Health,250,52,12,105,76,20
+astrazeneca,AstraZeneca,ASTRAZENECA PLC,AZN.L,AZN,GB,Europe,Pharma & Health,240,56,7,105,94,10
+hsbc,HSBC,HSBC HOLDINGS PLC,HSBA.L,HSBC,GB,Europe,Banking,240,66,23,3200,211,50
+shell,Shell,SHELL PLC,SHEL.L,SHEL,GB,Europe,Energy,215,285,16,390,96,10
+siemens,Siemens,SIEMENS AKTIENGESELLSCHAFT,SIE.DE,,DE,Europe,Industrials,210,85,9,165,313,35
+hermes,Hermès,HERMES INTERNATIONAL,RMS.PA,,FR,Europe,Luxury,260,17,5,24,25,10
+loreal,L'Oréal,L'OREAL,OR.PA,,FR,Europe,Consumer Staples,230,47,7,57,90,5
+totalenergies,TotalEnergies,TOTALENERGIES SE,TTE.PA,TTE,FR,Europe,Energy,135,215,16,285,102,0
+schneider,Schneider Electric,SCHNEIDER ELECTRIC SE,SU.PA,,FR,Europe,Industrials,150,42,5,70,155,5
+allianz,Allianz,ALLIANZ SE,ALV.DE,,DE,Europe,Insurance,160,180,11,1100,157,30
+deutsche-telekom,Deutsche Telekom,DEUTSCHE TELEKOM AG,DTE.DE,,DE,Europe,Telecom,170,125,12,330,198,10
+unilever,Unilever,UNILEVER PLC,ULVR.L,UL,GB,Europe,Consumer Staples,150,66,7,85,128,5
+santander,Banco Santander,"BANCO SANTANDER, S.A.",SAN.MC,SAN,ES,Europe,Banking,145,70,14,2000,207,100
+inditex,Inditex,"INDUSTRIA DE DISEÑO TEXTIL, S.A.",ITX.MC,,ES,Europe,Retail,170,42,7,40,162,5
+airbus,Airbus,AIRBUS SE,AIR.PA,,NL,Europe,Aerospace & Defense,180,75,5,135,157,50
+rheinmetall,Rheinmetall,RHEINMETALL AKTIENGESELLSCHAFT,RHM.DE,,DE,Europe,Aerospace & Defense,90,12,1,20,32,180
+ubs,UBS Group,UBS GROUP AG,UBSG.SW,UBS,CH,Europe,Banking,120,50,6,1600,105,25
+bnp-paribas,BNP Paribas,BNP PARIBAS,BNP.PA,,FR,Europe,Banking,95,55,13,3000,178,40
+volkswagen,Volkswagen Group,VOLKSWAGEN AKTIENGESELLSCHAFT,VOW3.DE,,DE,Europe,Automotive,60,350,13,690,679,10
+iberdrola,Iberdrola,"IBERDROLA, S.A.",IBE.MC,,ES,Europe,Utilities,125,49,6,170,42,35
+safran,Safran,SAFRAN,SAF.PA,,FR,Europe,Aerospace & Defense,140,30,4,60,100,45
+intesa,Intesa Sanpaolo,INTESA SANPAOLO S.P.A.,ISP.MI,,IT,Europe,Banking,105,40,10,1000,94,50
+mercedes-benz,Mercedes-Benz Group,MERCEDES-BENZ GROUP AG,MBG.DE,,DE,Europe,Automotive,65,160,11,290,166,5
+ab-inbev,AB InBev,ANHEUSER-BUSCH INBEV,ABI.BR,BUD,BE,Europe,Consumer Staples,120,59,6,210,144,10
+spotify,Spotify,SPOTIFY TECHNOLOGY S.A.,SPOT,SPOT,LU,Europe,Internet & Media,130,18,1,15,7,40
+mercadolibre,MercadoLibre,"MERCADOLIBRE, INC.",MELI,MELI,UY,Latin America,E-commerce & Cloud,110,25,2,26,84,15
+nubank,Nu Holdings,NU HOLDINGS LTD.,NU,NU,BR,Latin America,Banking,75,12,2,55,9,40
+petrobras,Petrobras,PETROLEO BRASILEIRO S.A. PETROBRAS,PETR4.SA,PBR,BR,Latin America,Energy,80,90,7,190,41,-10
+itau,Itaú Unibanco,ITAU UNIBANCO HOLDING S.A.,ITUB4.SA,ITUB,BR,Latin America,Banking,75,45,8,500,96,40
+vale,Vale,VALE S.A.,VALE3.SA,VALE,BR,Latin America,Materials & Mining,45,38,6,80,64,15
+southern-copper,Southern Copper,SOUTHERN COPPER CORPORATION,SCCO,SCCO,MX,Latin America,Materials & Mining,95,12,3,18,16,30
+walmex,Walmart de México,"WAL-MART DE MEXICO, S.A.B. DE C.V.",WALMEX.MX,,MX,Latin America,Retail,55,50,3,30,240,5
+america-movil,América Móvil,"AMÉRICA MÓVIL, S.A.B. DE C.V.",AMXB.MX,AMX,MX,Latin America,Telecom,60,46,2,80,176,20
+grupo-mexico,Grupo México,"GRUPO MÉXICO, S.A.B. DE C.V.",GMEXICOB.MX,,MX,Latin America,Materials & Mining,50,16,4,38,31,30
+femsa,FEMSA,"FOMENTO ECONÓMICO MEXICANO, S.A.B. DE C.V.",FEMSAUBD.MX,FMX,MX,Latin America,Consumer Staples,35,40,2,40,390,0
+banco-do-brasil,Banco do Brasil,BANCO DO BRASIL S.A.,BBAS3.SA,,BR,Latin America,Banking,25,40,6,400,85,-15
+ambev,Ambev,AMBEV S.A.,ABEV3.SA,ABEV,BR,Latin America,Consumer Staples,38,16,3,26,43,15
+banorte,Banorte,"GRUPO FINANCIERO BANORTE, S.A.B. DE C.V.",GFNORTEO.MX,,MX,Latin America,Banking,28,15,3,95,33,30
+weg,WEG,WEG S.A.,WEGE3.SA,,BR,Latin America,Industrials,30,7,1,8,47,-15
+credicorp,Credicorp,CREDICORP LTD.,BAP,BAP,PE,Latin America,Banking,20,6,1.5,65,38,35

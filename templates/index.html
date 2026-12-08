@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% from "_macros.html" import delta, chip, scorebar, signed, tags %}
+{% block body %}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">The 100index · {{ date|nice_date }}</p>
+    <h1>The world’s 100 most powerful companies,<br><em>re-ranked every day.</em></h1>
+    <p class="lede">We read the official business registers of the US, the EU, China, Japan and Latin America, the annual reports companies file with regulators, every trading session’s prices and the world’s news flow — and turn them into one score of corporate power.</p>
+    <div class="kpis">
+      <div><span>Combined market value</span><b>{{ total_mcap|money }}</b></div>
+      <div><span>Combined revenue</span><b>{{ index|sum(attribute='revenue')|money }}</b></div>
+      <div><span>Combined net income</span><b>{{ index|sum(attribute='net_income')|money }}</b></div>
+      <div><span>Home countries</span><b>{{ index|map(attribute='hq')|unique|list|length }}</b></div>
+    </div>
+    <div class="share">
+      <p class="label">Where the power sits — share of index market value</p>
+      {{ share_bar }}
+    </div>
+  </div>
+</section>
+
+<section class="wrap podium" aria-label="Top three">
+  {% for c in top10[:3] %}
+  <a class="pod p{{ loop.index }}" href="company/{{ c.slug }}.html">
+    <span class="big">{{ c.rank }}</span>
+    <div>
+      <h2>{{ c.hq|flag }} {{ c.name }}</h2>
+      <p>{{ c.sector }} · {{ c.ticker }}</p>
+      {{ scorebar(c.score) }}
+      <dl><div><dt>Market value</dt><dd>{{ c.mcap|money }}</dd></div><div><dt>Revenue</dt><dd>{{ c.revenue|money }}</dd></div><div><dt>Net income</dt><dd>{{ c.net_income|money }}</dd></div></dl>
+    </div>
+    {{ charts.spark(c.spark, 120, 34) }}
+  </a>
+  {% endfor %}
+</section>
+
+<section class="wrap grid-2">
+  <div class="panel">
+    <div class="phead"><h3>Today’s signals</h3><a href="signals.html">All signals →</a></div>
+    {% if signals %}
+    <ul class="feed">
+      {% for s in signals %}
+      <li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a>
+        <div class="meta"><a class="co" href="company/{{ s.company.slug }}.html">{{ s.company.name }}</a> · {{ s.source }} {{ tags(s.signals) }}</div></li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="empty">Signals appear once the news monitor has run. It scans Google News and the GDELT global media index for every company, every day.</p>{% endif %}
+  </div>
+  <div class="panel">
+    <div class="phead"><h3>Rank movers</h3><a href="movers.html">All movers →</a></div>
+    {% if have_prev and (risers or fallers) %}
+    <ul class="movers">
+      {% for c in risers %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>#{{ c.rank }}</span>{{ delta(c) }}</li>{% endfor %}
+      {% for c in fallers %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>#{{ c.rank }}</span>{{ delta(c) }}</li>{% endfor %}
+    </ul>
+    {% else %}<p class="empty">Rank changes are computed against the previous day’s snapshot — they appear after the second daily run.</p>{% endif %}
+    <div class="phead sub"><h3>Largest sectors</h3><a href="sectors.html">Sectors →</a></div>
+    <ul class="mini">{% for s in sectors[:5] %}<li><a href="sectors.html#{{ s.slug }}">{{ s.name }}</a><span>{{ s.count }} cos</span><b>{{ s.mcap|money }}</b></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="wrap ranking" id="ranking">
+  <div class="rhead">
+    <div><h2>The full ranking</h2><p>Click any column to sort. The Power Score combines six pillars — <a href="methodology.html">see how</a>.</p></div>
+    <div class="filters" role="group" aria-label="Filter ranking">
+      <input type="search" id="q" placeholder="Search company, ticker, country…" aria-label="Search">
+      <select id="fsector" aria-label="Sector"><option value="">All sectors</option>{% for s in sectors|sort(attribute='name') %}<option>{{ s.name }}</option>{% endfor %}</select>
+      <div class="chips" id="fregion">
+        <button class="on" data-r="">All</button>
+        {% for r in regions %}<button data-r="{{ r.name }}"><i style="background:var(--series-{{ r.slot }})"></i>{{ r.name }}</button>{% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="tablewrap">
+  <table class="rank" id="rank">
+    <thead><tr>
+      <th data-k="rank" data-t="n" class="num">#</th><th>Δ</th>
+      <th data-k="name">Company</th><th data-k="region">Region</th><th data-k="sector" class="hide-m">Sector</th>
+      <th data-k="score" data-t="n" class="num">Power Score</th>
+      <th data-k="mcap" data-t="n" class="num">Market value</th>
+      <th data-k="revenue" data-t="n" class="num hide-m">Revenue</th>
+      <th data-k="net_income" data-t="n" class="num hide-m">Net income</th>
+      <th data-k="ret1y" data-t="n" class="num">1Y</th>
+      <th class="hide-m">90 days</th>
+    </tr></thead>
+    <tbody>
+    {% for c in index %}
+    <tr data-rank="{{ c.rank }}" data-name="{{ c.name }}" data-region="{{ c.region }}" data-sector="{{ c.sector }}" data-score="{{ c.score }}" data-mcap="{{ c.mcap or 0 }}" data-revenue="{{ c.revenue or 0 }}" data-net_income="{{ c.net_income or 0 }}" data-ret1y="{{ c.ret1y or 0 }}" data-search="{{ (c.name ~ ' ' ~ c.ticker ~ ' ' ~ c.hq ~ ' ' ~ c.sector)|lower }}">
+      <td class="num rk">{{ c.rank }}</td><td>{{ delta(c) }}</td>
+      <td><a class="co" href="company/{{ c.slug }}.html"><span class="fl">{{ c.hq|flag }}</span>{{ c.name }}<small>{{ c.ticker }}</small></a></td>
+      <td>{{ chip(c.region) }}</td><td class="hide-m muted">{{ c.sector }}</td>
+      <td class="num">{{ scorebar(c.score) }}</td>
+      <td class="num">{{ c.mcap|money }}</td><td class="num hide-m">{{ c.revenue|money }}</td><td class="num hide-m">{{ c.net_income|money }}</td>
+      <td class="num">{{ signed(c.ret1y) }}</td>
+      <td class="hide-m">{{ charts.spark(c.spark) }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="count" id="count"></p>
+</section>
+{% endblock %}

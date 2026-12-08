@@ -1,0 +1,10 @@
+{% macro delta(c) -%}
+{%- if c.rank_change is none %}{% if c.prev_rank is none and meta.mode == 'live' %}<span class="delta new">NEW</span>{% else %}<span class="delta flat">–</span>{% endif %}
+{%- elif c.rank_change > 0 %}<span class="delta up" aria-label="up {{ c.rank_change }}">▲ {{ c.rank_change }}</span>
+{%- elif c.rank_change < 0 %}<span class="delta down" aria-label="down {{ -c.rank_change }}">▼ {{ -c.rank_change }}</span>
+{%- else %}<span class="delta flat">=</span>{% endif -%}
+{%- endmacro %}
+{% macro chip(region) -%}<span class="rchip"><i style="background:var(--series-{{ region_slot[region] }})"></i>{{ region }}</span>{%- endmacro %}
+{% macro scorebar(s) -%}<span class="score"><b>{{ '%.1f'|format(s) }}</b><span class="sbar"><span style="width:{{ s }}%"></span></span></span>{%- endmacro %}
+{% macro signed(v) -%}<span class="{{ 'pos' if v and v > 0 else ('neg' if v and v < 0 else '') }}">{{ v|pct }}</span>{%- endmacro %}
+{% macro tags(list) -%}{% for s in list %}<span class="tag t-{{ s|lower|replace('&','')|replace(' ','') }}">{{ s }}</span>{% endfor %}{%- endmacro %}

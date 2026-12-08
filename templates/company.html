@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% from "_macros.html" import delta, chip, scorebar, signed, tags %}
+{% block title %}{{ c.name }} — #{{ c.rank }} on the 100index{% endblock %}
+{% block desc %}{{ c.name }} ranks #{{ c.rank }} among the world's most powerful companies with a Power Score of {{ c.score }}.{% endblock %}
+{% block body %}
+{% set reg = c.registry or {} %}{% set mk = c.market or {} %}
+<section class="chero">
+  <div class="wrap">
+    <p class="crumbs"><a href="{{ root }}index.html">Ranking</a> / <a href="{{ root }}regions.html#{{ c.region|lower|replace(' ','-') }}">{{ c.region }}</a> / {{ c.sector }}</p>
+    <div class="ctop">
+      <div class="rankbadge {{ 'in' if c.in_index else 'out' }}"><span>{{ 'Rank' if c.in_index else 'Watchlist' }}</span><b>#{{ c.rank }}</b>{{ delta(c) }}</div>
+      <div class="ctitle">
+        <h1>{{ c.hq|flag }} {{ c.name }}</h1>
+        <p>{{ reg.legal_name or c.name }} · {{ c.ticker }}{% if mk.exchange %} · {{ mk.exchange }}{% endif %} · {{ chip(c.region) }}</p>
+      </div>
+      <div class="cscore"><span>Power Score</span><b>{{ '%.1f'|format(c.score) }}</b>{% if c.score_change is not none %}<small class="{{ 'pos' if c.score_change > 0 else 'neg' if c.score_change < 0 else '' }}">{{ '%+.2f'|format(c.score_change) }} vs yesterday</small>{% endif %}</div>
+    </div>
+    {% if not c.in_index %}<p class="note">Screened but currently outside the top 100 — tracked daily on the watchlist.</p>{% endif %}
+  </div>
+</section>
+
+<section class="wrap cgrid">
+  <div class="panel span2">
+    <div class="phead"><h3>Share price{% if mk.currency %} <small>({{ mk.currency }})</small>{% endif %}</h3>
+      <div class="pricebox">{% if mk.price %}<b>{{ '{:,.2f}'.format(mk.price) }}</b> {{ signed(c.chg1d) }} today{% endif %} · 1Y {{ signed(c.ret1y) }}</div></div>
+    {{ price_chart }}
+  </div>
+  <div class="panel">
+    <div class="phead"><h3>Score breakdown</h3></div>
+    <div class="pillars">
+      {% for p in pillars %}{% set v = c.pillars[p.key] %}
+      <div class="pillar" data-tip="{{ p.label }}: percentile {{ v }} of {{ meta.health.candidates }} candidates · weight {{ (p.weight*100)|int }}%">
+        <span class="pl">{{ p.label }} <small>{{ (p.weight*100)|int }}%</small></span>
+        <span class="track"><span class="fill" style="width:{{ v }}%"></span></span><b>{{ '%.0f'|format(v) }}</b>
+      </div>{% endfor %}
+    </div>
+    <p class="hint">Each pillar is the company’s percentile among all {{ meta.health.candidates }} screened candidates.</p>
+  </div>
+</section>
+
+<section class="wrap cgrid">
+  <div class="panel">
+    <div class="phead"><h3>Fundamentals</h3>{% if c.filing %}<a href="{{ c.filing.source_url }}" target="_blank" rel="noopener">Source filing →</a>{% endif %}</div>
+    <dl class="facts">
+      <div><dt>Market value</dt><dd>{{ c.mcap|money }}</dd></div>
+      <div><dt>Revenue (FY)</dt><dd>{{ c.revenue|money }}</dd></div>
+      <div><dt>Net income (FY)</dt><dd>{{ c.net_income|money }}</dd></div>
+      <div><dt>Net margin</dt><dd>{% if c.revenue and c.net_income is not none %}{{ (c.net_income / c.revenue * 100)|pct(false) }}{% else %}—{% endif %}</dd></div>
+      <div><dt>Total assets</dt><dd>{{ c.assets|money }}</dd></div>
+      <div><dt>Employees</dt><dd>{% if c.employees %}{{ (c.employees*1000)|num }}{% else %}—{% endif %}</dd></div>
+      <div><dt>3-month return</dt><dd>{{ signed(c.ret3m) }}</dd></div>
+      <div><dt>Fiscal year end</dt><dd>{{ (c.filing or {}).get('fiscal_year_end')|nice_date if c.filing else '—' }}</dd></div>
+    </dl>
+    <p class="hint">USD, converted at the day’s exchange rate. {% if c.filing %}Reported in {{ c.filing.reporting_currency }} via {{ c.filing.source }}.{% endif %}</p>
+  </div>
+  <div class="panel">
+    <div class="phead"><h3>Business register</h3>{% if reg.lei %}<a href="https://search.gleif.org/#/record/{{ reg.lei }}" target="_blank" rel="noopener">GLEIF record →</a>{% endif %}</div>
+    {% if reg.lei %}
+    <dl class="facts one">
+      <div><dt>Legal name</dt><dd>{{ reg.legal_name }}</dd></div>
+      <div><dt>LEI</dt><dd class="mono">{{ reg.lei }}</dd></div>
+      <div><dt>Jurisdiction</dt><dd>{{ reg.jurisdiction }}</dd></div>
+      <div><dt>Register</dt><dd>{{ reg.registry_name or '—' }}</dd></div>
+      <div><dt>Register number</dt><dd class="mono">{{ reg.registry_number or '—' }}</dd></div>
+      <div><dt>Headquarters</dt><dd>{{ reg.hq_city }}, {{ reg.hq_country }}</dd></div>
+      <div><dt>Entity status</dt><dd>{{ reg.entity_status }} · LEI {{ reg.lei_status }}</dd></div>
+    </dl>
+    {% else %}<p class="empty">Registry identity (LEI, register, register number, legal form) is resolved from the Global LEI System on the first live sync.</p>{% endif %}
+  </div>
+  <div class="panel">
+    <div class="phead"><h3>Rank history</h3></div>
+    {{ rank_chart }}
+    {% if peers %}<div class="phead sub"><h3>Sector peers</h3></div>
+    <ul class="mini">{% for p in peers %}<li><a href="{{ p.slug }}.html">{{ p.name }}</a><span>#{{ p.rank }}</span><b>{{ '%.1f'|format(p.score) }}</b></li>{% endfor %}</ul>{% endif %}
+  </div>
+</section>
+
+<section class="wrap cgrid">
+  <div class="panel span2">
+    <div class="phead"><h3>News & signals</h3>{% if c.news and c.news.articles_7d %}<span class="muted">{{ c.news.articles_7d|num }} articles in 7 days · media tone {{ '%+.2f'|format(c.news.tone) }}</span>{% endif %}</div>
+    {% if c.news and c.news['items'] %}
+    <ul class="feed">{% for it in c.news['items'] %}
+      <li><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a><div class="meta">{{ it.source }} · {{ it.published|nice_date if it.published else '' }} {{ tags(it.signals) }}</div></li>
+    {% endfor %}</ul>
+    {% else %}<p class="empty">No headlines collected yet. The news monitor checks this company every day.</p>{% endif %}
+  </div>
+  <div class="panel">
+    <div class="phead"><h3>Data provenance</h3></div>
+    <table class="prov"><tbody>
+      {% for k, label in [('mcap','Market value'),('revenue','Revenue'),('net_income','Net income'),('assets','Total assets'),('ret1y','1Y return'),('news_tone','Media tone'),('employees','Employees')] %}
+      {% set p = c.provenance.get(k) %}
+      <tr><th>{{ label }}</th><td>{{ p.src if p else '—' }}</td><td class="muted">{{ (p.asof|nice_date if p.asof != 'seed' else 'seed') if p else '' }}</td></tr>
+      {% endfor %}
+    </tbody></table>
+  </div>
+</section>
+{% endblock %}

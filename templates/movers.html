@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% from "_macros.html" import delta, signed %}
+{% block title %}Movers — 100index{% endblock %}
+{% block body %}
+<section class="hero slim"><div class="wrap">
+  <p class="eyebrow">Movers · {{ date|nice_date }}</p>
+  <h1>Who gained power. Who lost it.</h1>
+  <p class="lede">Every morning the full universe is re-scored and compared with the previous day’s index.</p>
+</div></section>
+<section class="wrap grid-2">
+  {% for title, list, empty in [('Biggest climbers', risers, 'No climbers today.'), ('Biggest fallers', fallers, 'No fallers today.')] %}
+  <div class="panel"><div class="phead"><h3>{{ title }}</h3></div>
+    {% if not have_prev %}<p class="empty">Rank changes appear after the second daily snapshot.</p>
+    {% elif list %}<ul class="movers">{% for c in list %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>#{{ c.prev_rank }} → #{{ c.rank }}</span>{{ delta(c) }}</li>{% endfor %}</ul>
+    {% else %}<p class="empty">{{ empty }}</p>{% endif %}</div>
+  {% endfor %}
+  <div class="panel"><div class="phead"><h3>New entries</h3></div>
+    {% if entries %}<ul class="movers">{% for c in entries %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>#{{ c.rank }}</span><span class="delta new">IN</span></li>{% endfor %}</ul>{% else %}<p class="empty">No new entries today.</p>{% endif %}</div>
+  <div class="panel"><div class="phead"><h3>Dropped out</h3></div>
+    {% if exits %}<ul class="movers">{% for c in exits %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>now #{{ c.rank }}</span><span class="delta down">OUT</span></li>{% endfor %}</ul>{% else %}<p class="empty">Nobody left the index today.</p>{% endif %}</div>
+  <div class="panel span2"><div class="phead"><h3>Biggest one-day share-price moves</h3></div>
+    {% if day_movers %}<ul class="movers">{% for c in day_movers %}<li><a href="company/{{ c.slug }}.html">{{ c.name }}</a><span>#{{ c.rank }}</span>{{ signed(c.chg1d) }}</li>{% endfor %}</ul>{% else %}<p class="empty">Daily price moves appear after the first live market sync.</p>{% endif %}</div>
+</section>
+{% endblock %}
