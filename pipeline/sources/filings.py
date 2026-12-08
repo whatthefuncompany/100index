@@ -128,7 +128,9 @@ def _parse_xbrl_json(doc: dict) -> dict | None:
             continue
         period = d["period"]
         end = period.split("/")[-1][:10]
-        if "/" in period and not 300 < _days(period[:10], end) < 380:
+        if "/" in period:  # xBRL-JSON period ends are exclusive (midnight of next day)
+            end = (dt.date.fromisoformat(end) - dt.timedelta(days=1)).isoformat()
+        if "/" in period and not 300 < _days(period[:10], end) < 380:  # annual only
             continue
         try:
             val = float(fact["value"])
